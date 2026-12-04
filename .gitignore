@@ -65,6 +65,10 @@ __pycache__/
 /paper/**/*.out
 /poster/**/build/
 
+# Local submission handoff packages and downloaded template archives.
+/deliverables/
+/templates/acm/*.zip
+
 # Transient console captures; named, machine-readable result artifacts are kept.
 /results/*_run_stdout.log
 /results/*_run_stderr.log
